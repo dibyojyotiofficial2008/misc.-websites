@@ -1,0 +1,252 @@
+{
+  "effectiveDate": "30.11.2026",
+  "commonItems": [
+    "Rice", "Roti", "Dal", "Dal Fry", "Puri", "Fried Rice",
+    "Bread (5pc)", "Butter (1pc)", "Jam (1pc)", "Ketchup",
+    "Tea", "Salad", "Plain Salad", "Pickle", "Nali", "Aloo Bharta", "Fryums"
+  ],
+  "days": {
+    "mon": {
+      "breakfast": [
+        { "name": "Corn Flakes with Milk & Banana", "veg": true, "cal": 220, "protein": 8 },
+        { "name": "Pau Bhaji", "veg": true, "cal": 360, "protein": 8 },
+        { "name": "Coffee", "veg": true, "cal": 60, "protein": 2 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Veg Kolhapuri", "veg": true, "cal": 180, "protein": 5 },
+        { "name": "Aloo Parwal Kassa", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "French Fries", "veg": true, "cal": 250, "protein": 3 },
+        { "name": "Mix Bhaja", "veg": true, "cal": 130, "protein": 3 },
+        { "name": "Plain Curd", "veg": true, "cal": 60, "protein": 6 }
+      ],
+      "snacks": [
+        { "name": "Vegetable Chop", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Ketchup", "veg": true, "cal": 20, "protein": 0 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "dinner": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal Fry", "veg": true, "cal": 160, "protein": 9 },
+        { "name": "Full Gobi Aloo Curry", "veg": true, "cal": 160, "protein": 4 },
+        { "name": "Ice Cream", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "Fruits Custard", "veg": true, "cal": 130, "protein": 4 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ]
+    },
+    "tue": {
+      "breakfast": [
+        { "name": "Corn Flakes with Milk & Banana", "veg": true, "cal": 220, "protein": 8 },
+        { "name": "Idli", "veg": true, "cal": 120, "protein": 4 },
+        { "name": "Sambar", "veg": true, "cal": 100, "protein": 6 },
+        { "name": "Chutney", "veg": true, "cal": 40, "protein": 1 },
+        { "name": "Poha", "veg": true, "cal": 200, "protein": 5 },
+        { "name": "Ghuguni", "veg": true, "cal": 180, "protein": 9 },
+        { "name": "Coffee", "veg": true, "cal": 60, "protein": 2 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Egg Curry", "veg": false, "cal": 200, "protein": 12 },
+        { "name": "Egg Kalia", "veg": false, "cal": 210, "protein": 12 },
+        { "name": "Malai Kofta", "veg": true, "cal": 280, "protein": 8 },
+        { "name": "Bhindi Aloo Masala", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "Tamato Khatamitha", "veg": true, "cal": 80, "protein": 1 },
+        { "name": "Salad", "veg": true, "cal": 30, "protein": 2 },
+        { "name": "Coin Papad", "veg": true, "cal": 40, "protein": 2 }
+      ],
+      "snacks": [
+        { "name": "Sprout Chaat", "veg": true, "cal": 120, "protein": 8 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "dinner": [
+        { "name": "Fried Rice", "veg": true, "cal": 250, "protein": 6 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal Fry", "veg": true, "cal": 160, "protein": 9 },
+        { "name": "Rajma Masala", "veg": true, "cal": 200, "protein": 10 },
+        { "name": "Mix Bhaja", "veg": true, "cal": 130, "protein": 3 },
+        { "name": "Veg Jaypuri", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Gulab Jamun", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ]
+    },
+    "wed": {
+      "breakfast": [
+        { "name": "Bread (5pc)", "veg": true, "cal": 350, "protein": 10 },
+        { "name": "Butter (1pc)", "veg": true, "cal": 40, "protein": 0 },
+        { "name": "Jam (1pc)", "veg": true, "cal": 30, "protein": 0 },
+        { "name": "Veg Cutlet", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Boiled Egg (2pc)", "veg": false, "cal": 140, "protein": 12 },
+        { "name": "Ketchup", "veg": true, "cal": 20, "protein": 0 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Fish Kalia", "veg": false, "cal": 220, "protein": 20 },
+        { "name": "Fish Homestyle with Potato", "veg": false, "cal": 230, "protein": 20 },
+        { "name": "Veg Manchurian", "veg": true, "cal": 200, "protein": 5 },
+        { "name": "Aloo Bharta", "veg": true, "cal": 130, "protein": 3 },
+        { "name": "Plain Salad", "veg": true, "cal": 30, "protein": 2 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ],
+      "snacks": [
+        { "name": "Maggi", "veg": true, "cal": 250, "protein": 6 },
+        { "name": "Piyazi", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Ketchup", "veg": true, "cal": 20, "protein": 0 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "dinner": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Chicken Home Style Curry", "veg": false, "cal": 250, "protein": 22 },
+        { "name": "Chicken Hyderabadi", "veg": false, "cal": 270, "protein": 24 },
+        { "name": "Paneer Bhurji", "veg": true, "cal": 220, "protein": 14 },
+        { "name": "Paneer Bharta", "veg": true, "cal": 210, "protein": 13 },
+        { "name": "Nali", "veg": true, "cal": 60, "protein": 2 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ]
+    },
+    "thu": {
+      "breakfast": [
+        { "name": "Corn Flakes with Milk & Banana", "veg": true, "cal": 220, "protein": 8 },
+        { "name": "Veg Chowmin", "veg": true, "cal": 250, "protein": 6 },
+        { "name": "Veg Pasta", "veg": true, "cal": 280, "protein": 7 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Punjabi Chole Masala", "veg": true, "cal": 220, "protein": 10 },
+        { "name": "Navratna Korma", "veg": true, "cal": 230, "protein": 6 },
+        { "name": "Dahi Kadhi", "veg": true, "cal": 120, "protein": 5 },
+        { "name": "Fryums", "veg": true, "cal": 70, "protein": 1 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ],
+      "snacks": [
+        { "name": "Chaat Papdi", "veg": true, "cal": 200, "protein": 5 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "dinner": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Veg Tadaka", "veg": true, "cal": 180, "protein": 9 },
+        { "name": "Mix Bhaja", "veg": true, "cal": 130, "protein": 3 },
+        { "name": "Semiya Kheer", "veg": true, "cal": 180, "protein": 5 },
+        { "name": "Rice Kheer", "veg": true, "cal": 200, "protein": 5 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ]
+    },
+    "fri": {
+      "breakfast": [
+        { "name": "Bread (5pc)", "veg": true, "cal": 350, "protein": 10 },
+        { "name": "Butter (1pc)", "veg": true, "cal": 40, "protein": 0 },
+        { "name": "Jam (1pc)", "veg": true, "cal": 30, "protein": 0 },
+        { "name": "Boiled Egg (2pc)", "veg": false, "cal": 140, "protein": 12 },
+        { "name": "Veg Cutlet", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Ketchup", "veg": true, "cal": 20, "protein": 0 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Fish Mustard", "veg": false, "cal": 220, "protein": 20 },
+        { "name": "Fish Punjabi", "veg": false, "cal": 230, "protein": 20 },
+        { "name": "Veg Jhalfry with Paneer", "veg": true, "cal": 220, "protein": 11 },
+        { "name": "Aloo Kalara Chips", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ],
+      "snacks": [
+        { "name": "Jhal Muri", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Coffee", "veg": true, "cal": 60, "protein": 2 }
+      ],
+      "dinner": [
+        { "name": "Veg Biriyani", "veg": true, "cal": 320, "protein": 6 },
+        { "name": "Paneer Butter Masala", "veg": true, "cal": 260, "protein": 13 },
+        { "name": "Chicken Biriyani", "veg": false, "cal": 380, "protein": 22 },
+        { "name": "Dahi Raita", "veg": true, "cal": 70, "protein": 4 }
+      ]
+    },
+    "sat": {
+      "breakfast": [
+        { "name": "Corn Flakes with Milk & Banana", "veg": true, "cal": 220, "protein": 8 },
+        { "name": "Vada", "veg": true, "cal": 180, "protein": 6 },
+        { "name": "Ghuguni", "veg": true, "cal": 180, "protein": 9 },
+        { "name": "Dahivada", "veg": true, "cal": 150, "protein": 6 },
+        { "name": "Aludum", "veg": true, "cal": 160, "protein": 3 },
+        { "name": "Coffee", "veg": true, "cal": 60, "protein": 2 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Soyabean Aloo Curry", "veg": true, "cal": 180, "protein": 9 },
+        { "name": "Besan Aloo Curry", "veg": true, "cal": 170, "protein": 6 },
+        { "name": "Aloo Chokha", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dahi Boondi", "veg": true, "cal": 110, "protein": 4 },
+        { "name": "Sriram Papad", "veg": true, "cal": 40, "protein": 2 }
+      ],
+      "snacks": [
+        { "name": "Pakodi", "veg": true, "cal": 180, "protein": 5 },
+        { "name": "Ketchup", "veg": true, "cal": 20, "protein": 0 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "dinner": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Chicken Butter Masala", "veg": false, "cal": 270, "protein": 23 },
+        { "name": "Chicken Kassa", "veg": false, "cal": 260, "protein": 22 },
+        { "name": "Sahi Paneer", "veg": true, "cal": 250, "protein": 13 },
+        { "name": "Paneer Khurma", "veg": true, "cal": 240, "protein": 12 },
+        { "name": "Kheera Gaja", "veg": true, "cal": 150, "protein": 2 }
+      ]
+    },
+    "sun": {
+      "breakfast": [
+        { "name": "Bread (5pc)", "veg": true, "cal": 350, "protein": 10 },
+        { "name": "Butter (1pc)", "veg": true, "cal": 40, "protein": 0 },
+        { "name": "Jam (1pc)", "veg": true, "cal": 30, "protein": 0 },
+        { "name": "Uttapam", "veg": true, "cal": 200, "protein": 5 },
+        { "name": "Sambar", "veg": true, "cal": 100, "protein": 6 },
+        { "name": "Chutney", "veg": true, "cal": 40, "protein": 1 },
+        { "name": "Chakuli", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "Alu Masala", "veg": true, "cal": 150, "protein": 3 },
+        { "name": "Coffee", "veg": true, "cal": 60, "protein": 2 }
+      ],
+      "lunch": [
+        { "name": "Rice", "veg": true, "cal": 200, "protein": 4 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal", "veg": true, "cal": 150, "protein": 9 },
+        { "name": "Egg Curry with Potato", "veg": false, "cal": 220, "protein": 12 },
+        { "name": "Egg Masala", "veg": false, "cal": 200, "protein": 12 },
+        { "name": "Cabbage Green", "veg": true, "cal": 80, "protein": 2 },
+        { "name": "Muter Alu Curry", "veg": true, "cal": 150, "protein": 4 },
+        { "name": "Dahi Salad", "veg": true, "cal": 60, "protein": 3 },
+        { "name": "Coin Papad", "veg": true, "cal": 40, "protein": 2 },
+        { "name": "Pickle", "veg": true, "cal": 20, "protein": 1 }
+      ],
+      "snacks": [
+        { "name": "Biscuit", "veg": true, "cal": 80, "protein": 2 },
+        { "name": "Tea", "veg": true, "cal": 50, "protein": 1 }
+      ],
+      "dinner": [
+        { "name": "Fried Rice", "veg": true, "cal": 250, "protein": 6 },
+        { "name": "Roti", "veg": true, "cal": 120, "protein": 3 },
+        { "name": "Dal Fry", "veg": true, "cal": 160, "protein": 9 },
+        { "name": "Chilly Chicken", "veg": false, "cal": 280, "protein": 24 },
+        { "name": "Chilly Paneer", "veg": true, "cal": 250, "protein": 14 },
+        { "name": "Boondi", "veg": true, "cal": 100, "protein": 3 },
+        { "name": "Icecream", "veg": true, "cal": 150, "protein": 3 }
+      ]
+    }
+  }
+}
