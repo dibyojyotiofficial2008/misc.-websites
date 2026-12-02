@@ -508,60 +508,58 @@
       <b>Diet tags:</b> 💪 High Protein · 🍃 Light Diet — shown next to relevant dishes.<br>
       <b>Calories / Protein:</b> use the filter above to show approximate per-serving calories or protein next to each dish in the Veg and Non-Veg sections (not shown for Common staples).
     </div>
-    <div class="credit">Effective from 24.08.2026 · Timings — Breakfast 7–10am · Lunch 1–3pm · Snacks 6–7pm · Dinner 8–10pm</div>
+    <div class="credit" id="creditLine">Effective from 30.11.2026 · Timings — Breakfast 7–10am · Lunch 1–3pm · Snacks 6–7pm · Dinner 8–10pm</div>
   </footer>
 
 </div>
 
 <script>
-/* ===================== DATA ===================== */
-const V = true, NV = false; // veg / non-veg flags
-const MENU = {
-  mon:{
-    breakfast:[["Corn Flakes with Milk & Banana",V],["Choley Bhatura",V],["Puri Aloo Curry",V],["Coffee",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Veg Kolhapuri",V],["Aloo Parwal Kassa",V],["Mix Bhaja",V],["French Fries",V],["Plain Curd",V],["Pickle",V]],
-    snacks:[["Vegetable Chop",V],["Ketchup",V],["Tea",V]],
-    dinner:[["Rice",V],["Roti",V],["Dal Fry",V],["Mutter Paneer",V],["Kadhai Paneer",V],["Mix Bhaja",V],["Semiya Kheer",V],["Rice Kheer",V],["Pickle",V]]
-  },
-  tue:{
-    breakfast:[["Corn Flakes with Milk & Banana",V],["Idli",V],["Sambar",V],["Chutney",V],["Poha",V],["Ghuguni",V],["Coffee",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Egg Curry",NV],["Egg Kalia",NV],["Malai Kofta",V],["Bhindi Aloo Masala",V],["Tamato Khatamitha",V],["Coin Papad",V],["Salad",V]],
-    snacks:[["Sprout Chaat",V],["Tea",V]],
-    dinner:[["Fried Rice",V],["Roti",V],["Rajma Masala",V],["Veg Jaypuri",V],["Mix Bhaji",V],["Gulab Jamun",V],["Pickle",V]]
-  },
-  wed:{
-    breakfast:[["Bread (5pc)",V],["Butter (1pc)",V],["Jam (1pc)",V],["Veg Cutlet",V],["Boiled Egg (2pc)",NV],["Ketchup",V],["Tea",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Fish Kalia",NV],["Fish Homestyle with Potato",NV],["Veg Manchurian",V],["Aloo Bharta",V],["Nali",V],["Pickle",V]],
-    snacks:[["Biscuit",V],["Tea",V]],
-    dinner:[["Rice",V],["Roti",V],["Dal",V],["Chicken Home Style Curry",NV],["Chicken Hyderabadi",NV],["Paneer Bhurji",V],["Paneer Bharta",V],["Salad",V],["Pickle",V]]
-  },
-  thu:{
-    breakfast:[["Corn Flakes with Milk & Banana",V],["Veg Chowmin",V],["Veg Pasta",V],["Tea",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Punjabi Chole Masala",V],["Navratna Korma",V],["Dahi Kadhi",V],["Nali",V],["Pickle",V]],
-    snacks:[["Chaat Papdi",V],["Tea",V]],
-    dinner:[["Rice",V],["Puri",V],["Chana Dal Nariyal Curry",V],["Aloo Dum",V],["Pickle",V],["Ice Cream",V],["Fruits Custard",V]]
-  },
-  fri:{
-    breakfast:[["Bread (5pc)",V],["Butter (1pc)",V],["Jam (1pc)",V],["Boiled Egg (2pc)",NV],["Veg Cutlet",V],["Ketchup",V],["Tea",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Fish Mustard",NV],["Fish Punjabi",NV],["Veg Jhalfry with Paneer",V],["Aloo Kalara Chips",V],["Pickle",V]],
-    snacks:[["Jhal Muri",V],["Coffee",V]],
-    dinner:[["Veg Biriyani",V],["Paneer Butter Masala",V],["Chicken Biriyani",NV],["Dahi Raita",V]]
-  },
-  sat:{
-    breakfast:[["Corn Flakes with Milk & Banana",V],["Vada",V],["Ghuguni",V],["Dahivada",V],["Aludum",V],["Coffee",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Soyabean Aloo Curry",V],["Besan Aloo Curry",V],["Aloo Chokha",V],["Plain Curd",V],["Sriram Papad",V],["Pickle",V]],
-    snacks:[["Pakodi",V],["Ketchup",V],["Tea",V]],
-    dinner:[["Rice",V],["Roti",V],["Chicken Butter Masala",NV],["Chicken Kassa",NV],["Sahi Paneer",V],["Paneer Khurma",V],["Kheera Gaja",V]]
-  },
-  sun:{
-    breakfast:[["Bread (5pc)",V],["Butter (1pc)",V],["Jam (1pc)",V],["Uttapam",V],["Sambar",V],["Chutny",V],["Chakuli",V],["Alu Masala",V],["Chutney",V],["Coffee",V]],
-    lunch:[["Rice",V],["Roti",V],["Dal",V],["Egg Curry with Potato",NV],["Egg Masala",NV],["Cabbage Green",V],["Muter Alu Curry",V],["Dahi Salad",V],["Coin Papad",V],["Pickle",V]],
-    snacks:[["Maggi",V],["Piyazi",V],["Ketchup",V],["Tea",V]],
-    dinner:[["Fried Rice",V],["Roti",V],["Dal Fry",V],["Chilly Chicken",NV],["Chilly Paneer",V],["Boondi",V],["Icecream",V]]
-  }
-};
+/* ===================== DYNAMIC MENU DATA (loaded from menu.json) ===================== */
+const V = true, NV = false;
+let MENU = {};
+let CALORIES = {};
+let PROTEIN = {};
+let COMMON_ITEMS = new Set();
 
-const DAY_KEYS = ["sun","mon","tue","wed","thu","fri","sat"]; // index = Date.getDay()
+function hydrateMenuData(data) {
+  COMMON_ITEMS = new Set(data.commonItems || []);
+  MENU = {};
+  CALORIES = {};
+  PROTEIN = {};
+
+  for (const [dayKey, meals] of Object.entries(data.days || {})) {
+    MENU[dayKey] = {};
+    for (const [mealKey, items] of Object.entries(meals)) {
+      MENU[dayKey][mealKey] = items.map(item => {
+        if (item.cal != null) CALORIES[item.name] = item.cal;
+        if (item.protein != null) PROTEIN[item.name] = item.protein;
+        return [item.name, item.veg];
+      });
+    }
+  }
+
+  if (data.effectiveDate) {
+    const creditEl = document.getElementById('creditLine');
+    if (creditEl) {
+      creditEl.textContent = `Effective from ${data.effectiveDate} · Timings — Breakfast 7–10am · Lunch 1–3pm · Snacks 6–7pm · Dinner 8–10pm`;
+    }
+  }
+}
+
+function getCalories(name){
+  return CALORIES[name] != null ? CALORIES[name] : 150;
+}
+function sumCalories(items){
+  return items.reduce((total, i)=> total + getCalories(i[0]), 0);
+}
+function getProtein(name){
+  return PROTEIN[name] != null ? PROTEIN[name] : 5;
+}
+function isCommonItem(name){
+  return COMMON_ITEMS.has(name);
+}
+
+const DAY_KEYS = ["sun","mon","tue","wed","thu","fri","sat"];
 const DAY_LABEL = {mon:"Mon",tue:"Tue",wed:"Wed",thu:"Thu",fri:"Fri",sat:"Sat",sun:"Sun"};
 const DAY_FULL = {mon:"Monday",tue:"Tuesday",wed:"Wednesday",thu:"Thursday",fri:"Friday",sat:"Saturday",sun:"Sunday"};
 const ORDER = ["mon","tue","wed","thu","fri","sat","sun"];
@@ -578,7 +576,6 @@ const MEALS = [
 ];
 
 /* ===================== DIET / MACRO TAGS ===================== */
-// keyword -> tag config. Order matters: first match wins per item.
 const PROTEIN_KEYWORDS = ["chicken","egg","fish","paneer","soyabean","rajma","malai kofta","chole","kofta"];
 const LIGHT_KEYWORDS = ["khichdi","curd","dahi","sambar","boiled","salad","soup","raita"];
 
@@ -592,69 +589,6 @@ function getDietTag(name){
   }
   return null;
 }
-
-/* ===================== CALORIE ESTIMATES (per serving, approximate) ===================== */
-const CALORIES = {
-  "Corn Flakes with Milk & Banana":220,"Choley Bhatura":450,"Puri Aloo Curry":350,"Coffee":60,
-  "Rice":200,"Roti":120,"Dal":150,"Veg Kolhapuri":180,"Aloo Parwal Kassa":150,"Mix Bhaja":130,
-  "French Fries":250,"Plain Curd":60,"Pickle":20,"Vegetable Chop":150,"Ketchup":20,"Tea":50,
-  "Dal Fry":160,"Mutter Paneer":220,"Kadhai Paneer":250,"Semiya Kheer":180,"Rice Kheer":200,
-  "Idli":120,"Sambar":100,"Chutney":40,"Poha":200,"Ghuguni":180,"Egg Curry":200,"Egg Kalia":210,
-  "Malai Kofta":280,"Bhindi Aloo Masala":150,"Tamato Khatamitha":80,"Coin Papad":40,"Salad":30,
-  "Sprout Chaat":120,"Fried Rice":250,"Rajma Masala":200,"Veg Jaypuri":150,"Mix Bhaji":130,
-  "Gulab Jamun":150,"Bread (5pc)":350,"Butter (1pc)":40,"Jam (1pc)":30,"Veg Cutlet":150,
-  "Boiled Egg (2pc)":140,"Fish Kalia":220,"Fish Homestyle with Potato":230,"Veg Manchurian":200,
-  "Aloo Bharta":130,"Nali":60,"Biscuit":80,"Chicken Home Style Curry":250,"Chicken Hyderabadi":270,
-  "Paneer Bhurji":220,"Paneer Bharta":210,"Veg Chowmin":250,"Veg Pasta":280,"Punjabi Chole Masala":220,
-  "Navratna Korma":230,"Dahi Kadhi":120,"Chaat Papdi":200,"Puri":100,"Chana Dal Nariyal Curry":180,
-  "Aloo Dum":160,"Ice Cream":150,"Fruits Custard":130,"Fish Mustard":220,"Fish Punjabi":230,
-  "Veg Jhalfry with Paneer":220,"Aloo Kalara Chips":150,"Jhal Muri":150,"Veg Biriyani":320,
-  "Paneer Butter Masala":260,"Chicken Biriyani":380,"Dahi Raita":70,"Vada":180,"Dahivada":150,
-  "Aludum":160,"Soyabean Aloo Curry":180,"Besan Aloo Curry":170,"Aloo Chokha":120,"Sriram Papad":40,
-  "Pakodi":180,"Uttapam":200,"Chutny":40,"Chakuli":150,"Alu Masala":150,"Egg Curry with Potato":220,
-  "Egg Masala":200,"Cabbage Green":80,"Muter Alu Curry":150,"Dahi Salad":60,"Maggi":250,"Piyazi":150,
-  "Chilly Chicken":280,"Chilly Paneer":250,"Boondi":100,"Icecream":150,"Chicken Butter Masala":270,
-  "Chicken Kassa":260,"Sahi Paneer":250,"Paneer Khurma":240,"Kheera Gaja":150
-};
-function getCalories(name){
-  return CALORIES[name] != null ? CALORIES[name] : 150; // fallback estimate
-}
-function sumCalories(items){
-  return items.reduce((total, i)=> total + getCalories(i[0]), 0);
-}
-
-/* ===================== PROTEIN ESTIMATES (grams per serving, approximate) ===================== */
-const PROTEIN = {
-  "Corn Flakes with Milk & Banana":8,"Choley Bhatura":12,"Puri Aloo Curry":6,"Coffee":2,
-  "Rice":4,"Roti":3,"Dal":9,"Veg Kolhapuri":5,"Aloo Parwal Kassa":3,"Mix Bhaja":3,
-  "French Fries":3,"Plain Curd":6,"Pickle":1,"Vegetable Chop":4,"Ketchup":0,"Tea":1,
-  "Dal Fry":9,"Mutter Paneer":12,"Kadhai Paneer":14,"Semiya Kheer":5,"Rice Kheer":5,
-  "Idli":4,"Sambar":6,"Chutney":1,"Poha":5,"Ghuguni":9,"Egg Curry":12,"Egg Kalia":12,
-  "Malai Kofta":8,"Bhindi Aloo Masala":3,"Tamato Khatamitha":1,"Coin Papad":2,"Salad":2,
-  "Sprout Chaat":8,"Fried Rice":6,"Rajma Masala":10,"Veg Jaypuri":4,"Mix Bhaji":3,
-  "Gulab Jamun":3,"Bread (5pc)":10,"Butter (1pc)":0,"Jam (1pc)":0,"Veg Cutlet":4,
-  "Boiled Egg (2pc)":12,"Fish Kalia":20,"Fish Homestyle with Potato":20,"Veg Manchurian":5,
-  "Aloo Bharta":3,"Nali":2,"Biscuit":2,"Chicken Home Style Curry":22,"Chicken Hyderabadi":24,
-  "Paneer Bhurji":14,"Paneer Bharta":13,"Veg Chowmin":6,"Veg Pasta":7,"Punjabi Chole Masala":10,
-  "Navratna Korma":6,"Dahi Kadhi":5,"Chaat Papdi":5,"Puri":2,"Chana Dal Nariyal Curry":8,
-  "Aloo Dum":3,"Ice Cream":3,"Fruits Custard":4,"Fish Mustard":20,"Fish Punjabi":20,
-  "Veg Jhalfry with Paneer":11,"Aloo Kalara Chips":3,"Jhal Muri":4,"Veg Biriyani":6,
-  "Paneer Butter Masala":13,"Chicken Biriyani":22,"Dahi Raita":4,"Vada":6,"Dahivada":6,
-  "Aludum":3,"Soyabean Aloo Curry":9,"Besan Aloo Curry":6,"Aloo Chokha":3,"Sriram Papad":2,
-  "Pakodi":5,"Uttapam":5,"Chutny":1,"Chakuli":3,"Alu Masala":3,"Egg Curry with Potato":12,
-  "Egg Masala":12,"Cabbage Green":2,"Muter Alu Curry":4,"Dahi Salad":3,"Maggi":6,"Piyazi":4,
-  "Chilly Chicken":24,"Chilly Paneer":14,"Boondi":3,"Icecream":3,"Chicken Butter Masala":23,
-  "Chicken Kassa":22,"Sahi Paneer":13,"Paneer Khurma":12,"Kheera Gaja":2
-};
-function getProtein(name){
-  return PROTEIN[name] != null ? PROTEIN[name] : 5; // fallback estimate
-}
-
-/* ===================== COMMON / STAPLE ITEMS ===================== */
-// These appear in almost every meal and are split into their own "Common" tab,
-// separate from the Veg/Non-Veg breakdown (and without a calorie counter).
-const COMMON_ITEMS = new Set(["Rice","Roti","Dal","Dal Fry","Puri","Fried Rice","Bread (5pc)","Butter (1pc)","Jam (1pc)","Ketchup","Tea","Salad","Pickle","Nali","Aloo Bharta"]);
-function isCommonItem(name){ return COMMON_ITEMS.has(name); }
 
 /* ===================== STATE ===================== */
 const todayKey = DAY_KEYS[new Date().getDay()];
@@ -672,8 +606,8 @@ function savePins(){
   try{ localStorage.setItem(PIN_KEY, JSON.stringify([...pinnedItems])); }catch(e){}
 }
 let pinnedItems = loadPins();
-let notifiedThisSession = new Set(); // avoid duplicate notifications per meal window
-let activeMetric = null; // null | 'calories' | 'protein' — which per-dish metric to display
+let notifiedThisSession = new Set();
+let activeMetric = null;
 
 /* ===================== DARK MODE ===================== */
 const root = document.documentElement;
@@ -686,7 +620,7 @@ const MOON_PATH = '<path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"></path
 function applyMode(dark){
   root.classList.toggle('dark', dark);
   modeIcon.innerHTML = dark ? SUN_PATH : MOON_PATH;
-  themeColorMeta.setAttribute('content', dark ? '#18140F' : '#FAF6EC');
+  themeColorMeta.setAttribute('content', dark ? '#101114' : '#FFFFFF');
 }
 let prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
 applyMode(prefersDark);
@@ -698,9 +632,6 @@ function atToday(h,m,dayOffset=0){
   d.setDate(d.getDate()+dayOffset);
   d.setHours(h,m,0,0);
   return d;
-}
-function fmtClock(d){
-  return d.toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
 }
 function fmtDuration(ms){
   let s = Math.max(0, Math.floor(ms/1000));
@@ -719,18 +650,19 @@ function mealStatus(meal, now){
 /* ===================== NEXT-OCCURRENCE FINDER (search + pins) ===================== */
 function findOccurrences(query, limit){
   const q = query.trim().toLowerCase();
-  if(!q) return [];
+  if(!q || !Object.keys(MENU).length) return [];
   const now = new Date();
   const results = [];
   for(let offset=0; offset<7 && results.length<(limit||999); offset++){
     const dIdx = (new Date().getDay() + offset) % 7;
     const dayKey = DAY_KEYS[dIdx];
     const dayData = MENU[dayKey];
+    if(!dayData) continue;
     for(const meal of MEALS){
       const start = atToday(meal.sh, meal.sm, offset);
       const end = atToday(meal.eh, meal.em, offset);
-      if(offset===0 && end<=now) continue; // this meal already fully ended today
-      const items = dayData[meal.key].filter(i=>i[0].toLowerCase().includes(q));
+      if(offset===0 && end<=now) continue;
+      const items = (dayData[meal.key] || []).filter(i=>i[0].toLowerCase().includes(q));
       items.forEach(i=>{
         results.push({dayKey, dayOffset:offset, mealKey:meal.key, mealLabel:meal.label, itemName:i[0], startDate:start, endDate:end});
       });
@@ -740,17 +672,19 @@ function findOccurrences(query, limit){
 }
 
 function nextOccurrenceForItem(itemName){
+  if(!Object.keys(MENU).length) return null;
   const now = new Date();
   const nameLower = itemName.toLowerCase();
   for(let offset=0; offset<8; offset++){
     const dIdx = (new Date().getDay() + offset) % 7;
     const dayKey = DAY_KEYS[dIdx];
     const dayData = MENU[dayKey];
+    if(!dayData) continue;
     for(const meal of MEALS){
       const start = atToday(meal.sh, meal.sm, offset);
       const end = atToday(meal.eh, meal.em, offset);
       if(offset===0 && end<=now) continue;
-      const found = dayData[meal.key].some(i=>i[0].toLowerCase()===nameLower);
+      const found = (dayData[meal.key] || []).some(i=>i[0].toLowerCase()===nameLower);
       if(found) return {dayKey, dayOffset:offset, mealKey:meal.key, mealLabel:meal.label, startDate:start, endDate:end};
     }
   }
@@ -793,7 +727,6 @@ function badgeFor(status){
 }
 
 function chipHtml(name, kind){
-  // kind: 'veg' | 'nonveg' | 'common'
   const tag = getDietTag(name);
   const pinned = pinnedItems.has(name);
   const tagHtml = tag ? `<span class="tag-emoji" title="${tag.label}">${tag.emoji}</span>` : '';
@@ -812,8 +745,10 @@ function renderMeals(){
   dayHeadingTag.textContent = selectedDay===todayKey ? 'Today' : '';
 
   const dayData = MENU[selectedDay];
+  if(!dayData) return;
+
   mealsContainer.innerHTML = MEALS.map((meal, idx)=>{
-    const items = dayData[meal.key];
+    const items = dayData[meal.key] || [];
     const commonItems = items.filter(i=>isCommonItem(i[0]));
     const remainingItems = items.filter(i=>!isCommonItem(i[0]));
     const vegItems = remainingItems.filter(i=>i[1]===V);
@@ -888,7 +823,7 @@ function attachChipInteractions(){
     let pressTimer = null;
     let longPressed = false;
 
-    const start = (e)=>{
+    const start = ()=>{
       longPressed = false;
       chip.classList.add('pressing');
       pressTimer = setTimeout(()=>{
@@ -1154,20 +1089,37 @@ function updateLiveStatuses(){
 }
 
 /* ===================== INIT ===================== */
-document.body.classList.add('loading');
-renderDayTabs();
-renderMetricFilter();
-renderMeals();
-renderPinnedSection();
-updateLiveStatuses();
-ticking = setInterval(updateLiveStatuses, 1000);
+async function initApp() {
+  document.body.classList.add('loading');
 
-const loadingScreen = document.getElementById('loadingScreen');
-setTimeout(()=>{
-  loadingScreen.classList.add('hidden');
-  document.body.classList.remove('loading');
-}, 1300);
+  try {
+    const res = await fetch('./menu.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error('Failed to load menu.json');
+    const data = await res.json();
+    hydrateMenuData(data);
+  } catch (err) {
+    console.error(err);
+    mealsContainer.innerHTML =
+      `<div class="notes" style="text-align:center; margin-top:16px;">
+        <b>Could not load menu.json.</b><br>Ensure <code>menu.json</code> is in the same directory as <code>index.html</code>.
+      </div>`;
+  }
 
+  renderDayTabs();
+  renderMetricFilter();
+  if (Object.keys(MENU).length) renderMeals();
+  renderPinnedSection();
+  updateLiveStatuses();
+  ticking = setInterval(updateLiveStatuses, 1000);
+
+  const loadingScreen = document.getElementById('loadingScreen');
+  setTimeout(()=>{
+    loadingScreen.classList.add('hidden');
+    document.body.classList.remove('loading');
+  }, 800);
+}
+
+initApp();
 </script>
 </body>
 </html>
